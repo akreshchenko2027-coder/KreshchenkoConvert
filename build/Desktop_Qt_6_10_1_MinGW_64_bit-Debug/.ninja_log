@@ -1,0 +1,9 @@
+# ninja log v6
+3	315	7941927209806760	Converter_autogen/timestamp	9423f4dcd0fd06ef
+3	315	7941927209806760	Converter_autogen/mocs_compilation.cpp	9423f4dcd0fd06ef
+3	315	7941927209806760	F:/Работа, эдиты и учеба/По урокам/KreshchenkoConvert/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Converter_autogen/timestamp	9423f4dcd0fd06ef
+3	315	7941927209806760	F:/Работа, эдиты и учеба/По урокам/KreshchenkoConvert/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Converter_autogen/mocs_compilation.cpp	9423f4dcd0fd06ef
+317	518	7941927210139753	CMakeFiles/Converter.dir/Converter_autogen/mocs_compilation.cpp.obj	d9b85289da561053
+345	2357	7941927210423760	CMakeFiles/Converter.dir/main.cpp.obj	d35dbab1ce03ecd2
+348	2761	7941927210458944	CMakeFiles/Converter.dir/mainwindow.cpp.obj	421323d5b1f18aae
+2761	3068	7941927234581196	Converter.exe	9b441c73a69b9b71

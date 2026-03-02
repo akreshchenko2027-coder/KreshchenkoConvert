@@ -1,0 +1,5 @@
+F:/Работа, эдиты и учеба/По урокам/KreshchenkoConvert/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/Converter.dir
+F:/Работа, эдиты и учеба/По урокам/KreshchenkoConvert/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+F:/Работа, эдиты и учеба/По урокам/KreshchenkoConvert/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+F:/Работа, эдиты и учеба/По урокам/KreshchenkoConvert/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/Converter_autogen_timestamp_deps.dir
+F:/Работа, эдиты и учеба/По урокам/KreshchenkoConvert/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/Converter_autogen.dir
